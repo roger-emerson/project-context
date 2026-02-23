@@ -1,0 +1,15 @@
+{
+  "name": "roger-emerson-project-context",
+  "description": "AI documentation lifecycle management for projects",
+  "owner": {
+    "name": "Roger Emerson"
+  },
+  "plugins": [
+    {
+      "name": "project-context",
+      "version": "1.0.0",
+      "description": "Generate, sync, and maintain CLAUDE.md and AI_AGENT_GUIDE.md across all projects with staleness detection",
+      "source": "./"
+    }
+  ]
+}

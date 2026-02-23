@@ -1,0 +1,22 @@
+{
+  "name": "project-context",
+  "version": "1.0.0",
+  "description": "Generate, sync, and maintain CLAUDE.md and AI_AGENT_GUIDE.md across all projects with staleness detection",
+  "author": {
+    "name": "Roger Emerson",
+    "email": "roger@nupraxus.dev"
+  },
+  "homepage": "https://github.com/roger-emerson/project-context",
+  "repository": "https://github.com/roger-emerson/project-context",
+  "keywords": [
+    "claude-md",
+    "ai-documentation",
+    "project-context",
+    "staleness-detection",
+    "documentation",
+    "ai-agents",
+    "cloudflare",
+    "workers"
+  ],
+  "license": "MIT"
+}
